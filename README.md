@@ -147,4 +147,4 @@ The script appends measurements to `benchmark-results.csv` in the current direct
 - [ ] Execute performance tests on at least two dataset sizes and record actual results
 - [ ] Prepare final presentation and complete report with real results
   Git practice: my first update.
-- 
+- Feature branch: favorites functionality.
