@@ -146,3 +146,5 @@ The script appends measurements to `benchmark-results.csv` in the current direct
 - [ ] Run the application and capture real screenshots
 - [ ] Execute performance tests on at least two dataset sizes and record actual results
 - [ ] Prepare final presentation and complete report with real results
+  Git practice: my first update.
+- 
