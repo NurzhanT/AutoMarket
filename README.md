@@ -149,3 +149,5 @@ The script appends measurements to `benchmark-results.csv` in the current direct
   Git practice: my first update.
 - Feature branch: favorites functionality.
 - Main branch: update project documentation.
+- Feature branch: car search.
+
