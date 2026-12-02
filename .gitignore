@@ -1,0 +1,16 @@
+# Java / Maven
+backend/target/
+*.class
+*.log
+.idea/
+*.iml
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Local benchmark outputs
+benchmark-results.csv
+__pycache__/
+backend/frontend_backup/
