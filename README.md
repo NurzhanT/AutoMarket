@@ -148,3 +148,4 @@ The script appends measurements to `benchmark-results.csv` in the current direct
 - [ ] Prepare final presentation and complete report with real results
   Git practice: my first update.
 - Feature branch: favorites functionality.
+- Main branch: update project documentation.
